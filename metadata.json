@@ -1,0 +1,5 @@
+{
+  "name": "RetroTerm AI",
+  "description": "An 80s style retro terminal chat application with CRT effects, Markdown support, and persistent history management powered by Gemini.",
+  "requestFramePermissions": []
+}
